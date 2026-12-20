@@ -1,0 +1,2 @@
+package com.roadresq.emergency;
+public enum EmergencyStatus { REPORTED, VERIFIED, AMBULANCE_ASSIGNED, EN_ROUTE, ARRIVED, PATIENT_TRANSFERRED, COMPLETED, CANCELLED }

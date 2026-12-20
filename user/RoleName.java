@@ -1,0 +1,2 @@
+package com.roadresq.user;
+public enum RoleName { CITIZEN, AMBULANCE_PERSONNEL, HOSPITAL_ADMIN, TRAFFIC_POLICE, CONTROL_CENTRE, SUPER_ADMIN }

@@ -1,0 +1,17 @@
+2026-12-20T12:40:06.276Z [INFO] ----------------------invoke appmod-redirect-to-upgrade-agent----------------------
+2026-12-20T12:40:06.277Z [INFO] [Tool.invoke]({name: appmod-redirect-to-upgrade-agent, modelId: undefined, input: {
+  "originalPrompt": "upgrade java runtime to the latest LTS version in auto-execution mode.",
+  "projectPath": "C:\\Users\\mirra\\OneDrive\\Desktop\\RoadResQ\\backend"
+}}).
+2026-12-20T12:40:06.278Z [INFO] [Tool.invoke] do invoke.
+2026-12-20T12:40:06.280Z [INFO] [RedirectToUpgradeAgentTool] Redirecting to custom agent "modernize-java-upgrade" with prompt: upgrade java runtime to the latest LTS version in auto-execution mode.
+2026-12-20T12:40:07.250Z [INFO] [RedirectToUpgradeAgentTool] Redirected to custom agent "modernize-java-upgrade". User MUST switch to the new agent to continue.
+2026-12-20T12:40:07.254Z [INFO] [Tool.invoke]({result: {
+  "message": "The upgrade request has been redirected to the \"modernize-java-upgrade\" agent in a new chat session. You MUST! stop processing in this session.",
+  "result": {
+    "redirected": true,
+    "agentName": "modernize-java-upgrade",
+    "prompt": "upgrade java runtime to the latest LTS version in auto-execution mode."
+  }
+}}).
+2026-12-20T12:40:07.256Z [INFO] ----------------------invoked appmod-redirect-to-upgrade-agent----------------------
