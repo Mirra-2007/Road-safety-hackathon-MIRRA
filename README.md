@@ -1,5 +1,8 @@
 # Road-safety-hackathon-MIRRA
 RoadResQ has a primary objective, that is to reduce delays in emergency response by connecting citizens, ambulance personnel, hospitals, traffic police and emergency control centres through one platform.
+
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/abc4e0f0-435f-4e91-b4f3-6ffb568c6393" />
+
 Team: mirram.cse2025 
 Team member: Mirra M
 Theme 3: Emergency care that saves crash victims. 
